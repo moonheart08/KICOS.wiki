@@ -2,6 +2,9 @@ https://github.com/moonheart08/KICOS/blob/ea3fa5288ecda6aa0d1a0cfa899687854e9543
 
 All key functions are part of the underlying keyboard driver, and have (relatively) high reliability. If they do not respond, you've got bigger issues.
 
+Pressing `PAUSE` will switch the input mode to command mode, and the next keypress (holding PAUSE is not required) will be treated as a function if it exists.
+A syslog message will be written to indicate that the system is waiting for a keypress, and unknown keys will be logged.
+
 | Key | Function |
 |---|---|
 | `w` | Log ptree output to syslog. |
